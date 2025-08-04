@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Media Cards</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+      text-align: center;
+      margin: 50px 0;
+    }
+
+    .card-container {
+      text-align: center;
+    }
+
+    .card {
+      display: inline-block;
+      width: 250px;
+      margin: 15px;
+      padding: 30px 20px;
+      border: 2px solid #000;
+      border-radius: 6px;
+      vertical-align: top;
+    }
+
+    .card.instagram {
+      background-color: #e84393;
+      color: #fff;
+      border: none;
+    }
+
+    .card i {
+      font-size: 50px;
+      margin-bottom: 20px;
+    }
+
+    .card h2 {
+      font-size: 24px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .card p {
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .card button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .card.instagram button {
+      background: #fff;
+      color: #e84393;
+    }
+
+    .card:not(.instagram) button {
+      background: #000;
+      color: #fff;
+    }
+
+    .card button:hover {
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card-container">
+    <div class="card">
+      <i class="fa fa-twitter"></i>
+      <h2>TWITTER</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button>READ MORE</button>
+    </div>
+
+    <div class="card instagram">
+      <i class="fa fa-instagram"></i>
+      <h2>INSTAGRAM</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button>READ MORE</button>
+    </div>
+
+    <div class="card">
+      <i class="fa fa-youtube"></i>
+      <h2>YOUTUBE</h2>
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita ullam aliquid non eligendi, nemo est neque reiciendis error?</p>
+      <button>READ MORE</button>
+    </div>
+  </div>
+
+</body>
+</html>
